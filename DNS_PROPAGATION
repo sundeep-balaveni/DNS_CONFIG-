@@ -1,0 +1,14 @@
+DNS -- > Domain name system 
+
+When a user wants to access some service it is assosiated with some IP address 
+
+DNS resolving is the process of translating a human-readable domain name
+
+USE --- > Recursive DNS resolver [Proviided by internet provider ]---->Browser [Cache]--->OS[Cache]--->Root servers[.com?]--->[TLD servers] + [TLD records]-----> hostinger[]---->Route 53 Name Servers--[TTL {Time to Live}]--- Server
+
+TTL ----> updates the cache ,  incase it is 60 it updates every 60 sec 
+
+If you have it for 1 day it will update for one day all the requests from user will take the ip from the cache 
+
+Check weather the dns is configured ---> nslookup <domain name>
+
